@@ -1,0 +1,91 @@
+.post-div {
+  max-width: 1216px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  text-align: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer {
+  background: var(--body-background);
+  padding: 40px 0;
+  margin-top: 280px;
+}
+
+:root {
+  --body-background: aliceblue;
+  --title: black;
+  --primary: #2196f3;
+  --background: aliceblue;
+}
+
+[data-theme="dark"] {
+  --body-background: black;
+  --title: white;
+  --primary: #2196f3;
+  --background: #1d1d2c;
+}
+
+/* The slider */
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  -webkit-transition: 0.4s;
+  transition: 0.4s;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 20px;
+  width: 20px;
+  left: 4px;
+  bottom: 4px;
+  background-color: var(--primary);
+  -webkit-transition: 0.4s;
+  transition: 0.4s;
+}
+
+input:checked + .slider {
+  background-color: skyblue;
+}
+
+input:focus + .slider {
+  box-shadow: 0 0 1px skyblue;
+}
+
+input:checked + .slider:before {
+  -webkit-transform: translateX(26px);
+  -ms-transform: translateX(26px);
+  transform: translateX(26px);
+}
+
+/* Rounded sliders */
+.slider.round {
+  border-radius: 34px;
+}
+
+.slider.round:before {
+  border-radius: 50%;
+}
+
+.wrapper {
+  padding-left: 45%;
+  padding-top: 5%;
+  background-color: var(--body-background);
+  color: var(--title);
+}
+
+body {
+  background-color: var(--body-background);
+  color: var(--title);
+}

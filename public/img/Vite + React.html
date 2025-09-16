@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<!-- saved from url=(0022)http://localhost:5173/ -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <script type="module">import { injectIntoGlobalHook } from "/@react-refresh";
+injectIntoGlobalHook(window);
+window.$RefreshReg$ = () => {};
+window.$RefreshSig$ = () => (type) => type;</script>
+
+    <script type="module" src="./Vite + React_files/client"></script>
+
+    
+    <link rel="icon" type="image/svg+xml" href="http://localhost:5173/vite.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vite + React</title>
+  <style type="text/css" data-vite-dev-id="/home/shox/Документы/projects/test-blog-app/src/index.css">* {
+  box-sizing: border-box;
+  margin: 0;
+}
+</style><style type="text/css" data-vite-dev-id="/home/shox/Документы/projects/test-blog-app/src/App.css">.app {
+  max-width: 1216px;
+  background-color: white;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.post-div {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  text-align: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer {
+  background: #f6f6f7;
+  padding: 40px 0;
+  margin-top: 280px;
+}
+</style><style type="text/css" data-vite-dev-id="/home/shox/Документы/projects/test-blog-app/src/components/home/Home.css">
+</style><style type="text/css" data-vite-dev-id="/home/shox/Документы/projects/test-blog-app/src/cards/post.css">@import url("https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+.post-container {
+  max-width: 1216px;
+  margin: 0 auto;
+}
+
+.cards {
+  display: flex;
+  flex-direction: column;
+  width: 392px;
+  font-family: "Work Sans", sans-serif;
+  font-weight: 600;
+  border-radius: 12px;
+  border: 1px solid #e8e8ea;
+  padding: 16px;
+  gap: 16px;
+  height: 100%;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.cards:hover {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  transform: scale(1.02);
+  background-color: azure;
+}
+
+.img {
+  width: 100%;
+  height: 340px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.technology {
+  max-width: 90px;
+  font-family: "Work Sans", sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  border-radius: 6px;
+  color: #4b6bfb;
+  background-color: aliceblue;
+  padding: 2px 6px;
+}
+
+.technology > a {
+  text-decoration: none;
+}
+
+.Title {
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 28px;
+}
+
+.Short_Info {
+  display: flex;
+
+  gap: 20px;
+}
+
+.Short_Info p {
+  font-family: "Work Sans", sans-serif;
+  font-weight: 500;
+  color: #97989f;
+  margin-top: 5px;
+}
+</style><style type="text/css" data-vite-dev-id="/home/shox/Документы/projects/test-blog-app/src/Layout/Footer.css">@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+@media screen and (max-width: 1218px) {
+  .container-footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    margin-top: 50px;
+  }
+
+  .m-newsletter {
+    margin: 2rem auto 0;
+  }
+
+  .about,
+  .email {
+    position: relative;
+    left: 2rem;
+  }
+}
+@media (max-width: 1216px) {
+  .Copyright {
+    display: flex;
+    flex-direction: column;
+  }
+}
+.container-footer {
+  max-width: 1216px; /* width emas, max-width ishlatiladi */
+  margin: 0 auto; /* markazga tushadi */
+  padding: 60px 20px; /* chap-o‘ngdan joy qoldiradi */
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap; /* kichik ekranlarda pastga tushadi */
+}
+.info {
+  display: flex;
+  flex-direction: column;
+  width: 289px;
+  height: 236px;
+  gap: 24px;
+}
+.about {
+  margin-bottom: 10px;
+}
+.about h2 {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 600;
+
+  line-height: 28px;
+  margin-bottom: 15px;
+}
+.about p {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 200;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+}
+.email {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 208px;
+  height: 52px;
+}
+.email p {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 400;
+}
+.email strong {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 600;
+}
+.link {
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+}
+.quick-list,
+.category-link {
+  display: flex;
+  flex-direction: column;
+  width: 89px;
+  height: 184px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 400;
+  gap: 8px;
+  color: #3b3c4a;
+}
+.quick-list a,
+.category-link a {
+  text-decoration: none;
+  color: #3b3c4a;
+}
+.quick-list h2,
+.category-link h2 {
+  width: 90px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 600;
+  color: #181a2a;
+}
+.m-newsletter {
+  width: 392px;
+  height: 254px;
+  padding: 32px;
+  border-radius: 12px;
+  background-color: #ffffff;
+}
+.m-newsletter h2 {
+  margin-bottom: 8px;
+  text-align: center;
+  font-size: 25px;
+  font-family: "Work Sans", sans-serif;
+  font-weight: 600;
+}
+.m-newsletter p {
+  text-align: center;
+  font-weight: 400;
+  font-size: 16px;
+  font-family: "Work Sans", sans-serif;
+  font-weight: 400;
+  color: #696a75;
+}
+.input-wrapper {
+  position: relative;
+  width: 320px;
+  margin-top: 30px;
+}
+.input-wrapper .input {
+  width: 100%;
+  height: 48px;
+  border-radius: 6px;
+  padding: 12px 16px 12px 40px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: transform 1s;
+}
+.input:hover {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  transform: scale(1.02);
+}
+.input-wrapper .vector {
+  position: absolute;
+
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 17px;
+  height: 13px;
+}
+.button {
+  margin-top: 10px;
+  width: 320px;
+  height: 48px;
+  border: none;
+  border-radius: 6px;
+  padding-top: 12px;
+  padding-right: 20px;
+  padding-bottom: 12px;
+  padding-left: 20px;
+  color: white;
+  font-weight: bold;
+  background-color: #4b6bfb;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: transform 1s;
+}
+.button:hover {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  transform: scale(1.05);
+}
+.Copyright {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f6f6f7;
+  padding: 20px 40px;
+  margin-top: 50px;
+}
+.Copyright-Info p {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 400;
+}
+.link2 {
+  display: flex;
+  margin-left: auto;
+  gap: 16px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 400;
+}
+.link2 a {
+  text-decoration: none;
+  color: #181a2a;
+}
+@media screen and (max-width: 1217px) {
+  .Copyright {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .link2 {
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    margin-left: 0;
+  }
+}
+</style><style type="text/css" data-vite-dev-id="/home/shox/Документы/projects/test-blog-app/src/Layout/NavBar.css">@import url("https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  list-style: none;
+}
+
+body {
+  box-sizing: border-box;
+}
+
+nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 15px;
+  margin-right: 3rem;
+}
+
+.logo {
+  position: relative;
+  right: 4rem;
+}
+
+.nav-links {
+  display: flex;
+  justify-content: space-around;
+  gap: 30px;
+}
+
+.nav-links a {
+  letter-spacing: 1px;
+  font-size: 18px;
+  color: #000000f1;
+  position: relative;
+  left: 3rem;
+}
+
+.nav-input {
+  position: relative;
+  left: 10rem;
+}
+
+.input1 {
+  width: 166px;
+  height: 36px;
+  border-radius: 5px;
+  background-color: #f4f4f5;
+}
+
+.nav-input img {
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  top: 0.5rem;
+  right: 0.8rem;
+}
+
+.nav-icons {
+  position: relative;
+  left: 7.1rem;
+}
+
+.burger {
+  display: none;
+  cursor: pointer;
+}
+
+.burger div {
+  width: 25px;
+  height: 3px;
+  background-color: #000;
+  margin: 5px;
+}
+
+@media (min-width: 0) and (max-width: 1024px) {
+  .nav-links {
+    width: 25%;
+  }
+}
+
+@media screen and (max-width: 1218px) {
+  nav {
+    display: flex;
+
+    justify-content: space-between;
+  }
+
+  .nav-links {
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    position: absolute;
+    right: 0;
+    height: 92vh;
+    top: 8vh;
+    background: rgba(240, 240, 240, 0.9);
+    width: 50%;
+    transform: translateX(100%);
+    transition: transform 0.5s ease-in;
+  }
+
+  html,
+  body {
+    overflow-x: hidden;
+  }
+
+  .nav-input {
+    margin-right: 12rem;
+  }
+
+  .nav-links.active {
+    transform: translateX(0);
+  }
+  .burger {
+    display: block;
+  }
+
+  .nav-icons {
+    margin-right: 8rem;
+  }
+
+  .logo {
+    margin-left: 8rem;
+  }
+}
+</style><style type="text/css" data-vite-dev-id="/home/shox/Документы/projects/test-blog-app/src/components/blog/Blog.css">@import url("https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap");
+
+h2 {
+  font-family: "Work Sans", sans-serif;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 28px;
+  color: #181a2a;
+}
+
+.nav {
+  width: 1216px;
+  margin: auto;
+  position: sticky;
+  top: 0;
+  margin-top: 32px;
+  margin-bottom: 65px;
+}
+
+.main-cotainer {
+  max-width: 800px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  margin: auto;
+}
+
+.main-button {
+  width: 101px;
+  height: 32px;
+  border-radius: 12px;
+  padding: 6px 12px;
+  background-color: #4b6bfb;
+  color: white;
+}
+
+.blog-info {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.blog-info .title {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: row;
+  font-family: "Work Sans", sans-serif;
+  font-weight: 600;
+  font-size: 36px;
+  line-height: 40px;
+  letter-spacing: 0%;
+  color: #181a2a;
+}
+
+.blog-info span {
+  display: flex;
+  gap: 24px;
+  font-family: "Work Sans", sans-serif;
+  color: #696a75;
+  font-weight: 400;
+}
+
+span img {
+  width: 28px;
+  height: 28px;
+  border-radius: 28px;
+}
+
+.author {
+  display: flex;
+  gap: 8px;
+}
+
+.image {
+  height: 462px;
+  border-radius: 12px;
+}
+
+.para {
+  display: flex;
+  flex-direction: column;
+  height: 320px;
+  gap: 32px;
+  font-family: "Source Serif 4", serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 32px;
+  letter-spacing: 0%;
+  margin-top: 16px;
+  margin-bottom: 32px;
+}
+
+.para-p {
+  margin-bottom: 35px;
+}
+
+.quote {
+  height: 128px;
+
+  border-left: 4px solid #e8e8ea;
+
+  border-radius: 12px;
+  /* gap: 32px; */
+  padding: 32px;
+  background-color: #f6f6f7;
+}
+
+.quote p {
+  width: 736px;
+  height: 64px;
+  font-family: "Source Serif 4", serif;
+  font-weight: 400;
+  font-style: italic;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: 0%;
+}
+
+.Smartly p {
+  font-size: 20px;
+  font-family: "Source Serif 4", serif;
+  font-weight: 400;
+  line-height: 32px;
+  letter-spacing: 0%;
+  margin-top: 16px;
+  margin-bottom: 32px;
+  color: #3b3c4a;
+}
+
+.stay-safe p {
+  font-size: 20px;
+  font-family: "Source Serif 4", serif;
+  font-weight: 400;
+  line-height: 32px;
+  letter-spacing: 0%;
+  margin-top: 16px;
+  margin-bottom: 32px;
+  color: #3b3c4a;
+}
+
+.immerse p {
+  font-size: 20px;
+  font-family: "Source Serif 4", serif;
+  font-weight: 400;
+  line-height: 32px;
+  letter-spacing: 0%;
+  margin-top: 16px;
+  margin-bottom: 32px;
+  color: #3b3c4a;
+}
+
+.capture-memories p {
+  font-size: 20px;
+  font-family: "Source Serif 4", serif;
+  font-weight: 400;
+  line-height: 32px;
+  letter-spacing: 0%;
+  margin-top: 16px;
+  margin-bottom: 32px;
+  color: #3b3c4a;
+}
+
+.conclusion p {
+  font-size: 20px;
+  font-family: "Source Serif 4", serif;
+  font-weight: 400;
+  line-height: 32px;
+  letter-spacing: 0%;
+  margin-top: 16px;
+  color: #3b3c4a;
+}
+</style></head>
+  <body style="overflow: auto;">
+    <div id="root"><div class="container2"><div class="app" style="background: white; color: black;"><div style="background: white; color: black;"><div class="navbar-container"><nav><div class="logo"><img alt="" src="./Vite + React_files/Logo.svg"></div><ul class="nav-links"><li> <a aria-current="page" class="active" href="http://localhost:5173/" data-discover="true">Home</a></li><li><a class="" href="http://localhost:5173/blog" data-discover="true">Blog</a></li><li><a class="" href="http://localhost:5173/contact" data-discover="true">Contact</a></li><li><a class="" href="http://localhost:5173/singlepost" data-discover="true">SinglePost</a></li><li> <a class="" href="http://localhost:5173/pages" data-discover="true">Pages</a></li><div class="nav-input"><input class="input1" type="text"><img alt="" src="data:image/svg+xml,%3csvg%20width=&#39;16&#39;%20height=&#39;16&#39;%20viewBox=&#39;0%200%2016%2016&#39;%20fill=&#39;none&#39;%20xmlns=&#39;http://www.w3.org/2000/svg&#39;%3e%3cpath%20d=&#39;M6.90906%202C5.93814%202%204.98903%202.28791%204.18174%202.82733C3.37444%203.36674%202.74524%204.13343%202.37368%205.03045C2.00213%205.92746%201.90491%206.91451%202.09433%207.86677C2.28375%208.81904%202.75129%209.69375%203.43783%2010.3803C4.12438%2011.0668%204.99909%2011.5344%205.95135%2011.7238C6.90362%2011.9132%207.89067%2011.816%208.78768%2011.4444C9.6847%2011.0729%2010.4514%2010.4437%2010.9908%209.63639C11.5302%208.8291%2011.8181%207.87998%2011.8181%206.90906C11.818%205.60712%2011.3008%204.35853%2010.3802%203.43792C9.45959%202.51731%208.211%202.00008%206.90906%202Z&#39;%20stroke=&#39;%2352525B&#39;%20stroke-width=&#39;1.5&#39;%20stroke-miterlimit=&#39;10&#39;/%3e%3cpath%20d=&#39;M10.5715%2010.5716L14%2014&#39;%20stroke=&#39;%2352525B&#39;%20stroke-width=&#39;1.5&#39;%20stroke-miterlimit=&#39;10&#39;%20stroke-linecap=&#39;round&#39;/%3e%3c/svg%3e"></div></ul><div class="nav-icons"><img width="24" height="24" alt="" src="data:image/svg+xml,%3c?xml%20version=%271.0%27%20encoding=%27utf-8%27?%3e%3c!--%20Uploaded%20to:%20SVG%20Repo,%20www.svgrepo.com,%20Generator:%20SVG%20Repo%20Mixer%20Tools%20--%3e%3csvg%20width=%27800px%27%20height=%27800px%27%20viewBox=%270%200%2032%2032%27%20xmlns=%27http://www.w3.org/2000/svg%27%3e%3cg%20fill=%27none%27%20fill-rule=%27evenodd%27%3e%3cpath%20d=%27m0%200h32v32h-32z%27/%3e%3cpath%20d=%27m22%206c5.5228475%200%2010%204.4771525%2010%2010s-4.4771525%2010-10%2010h-12c-5.5228475%200-10-4.4771525-10-10s4.4771525-10%2010-10zm0%202h-12c-4.418278%200-8%203.581722-8%208%200%204.3349143%203.44783777%207.8645429%207.75082067%207.9961932l.24917933.0038068h12c4.418278%200%208-3.581722%208-8%200-4.3349143-3.4478378-7.86454287-7.7508207-7.99619318zm0%202c3.3137085%200%206%202.6862915%206%206s-2.6862915%206-6%206-6-2.6862915-6-6%202.6862915-6%206-6zm0%202c-2.209139%200-4%201.790861-4%204s1.790861%204%204%204%204-1.790861%204-4-1.790861-4-4-4z%27%20fill=%27%23000000%27%20fill-rule=%27nonzero%27/%3e%3c/g%3e%3c/svg%3e"></div><div class="burger"><div class="line1"></div><div class="line2"></div><div class="line3"></div></div></nav></div><div class="post-div"><div class="post-container"><div class="cards"><img class="img" src="./Vite + React_files/img1.jpg"><div class="technology"><a href="http://localhost:5173/#">Technology</a></div><div class="Title"><p>The Impact of Technology on the Workplace: How Technology is Changing</p></div><div class="Short_Info"><img class="author-img" alt="" src="./Vite + React_files/author1.png"><p>John Doe</p><p>2025-08-04</p></div></div></div><div class="post-container"><div class="cards"><img class="img" src="./Vite + React_files/img2.jpg"><div class="technology"><a href="http://localhost:5173/#">Technology</a></div><div class="Title"><p>The Impact of Technology on the Workplace: How Technology is Changing</p></div><div class="Short_Info"><img class="author-img" alt="" src="./Vite + React_files/author2.png"><p>Sarah Johnson</p><p>2025-07-29</p></div></div></div><div class="post-container"><div class="cards"><img class="img" src="./Vite + React_files/img3.jpg"><div class="technology"><a href="http://localhost:5173/#">Technology</a></div><div class="Title"><p>The Impact of Technology on the Workplace: How Technology is Changing</p></div><div class="Short_Info"><img class="author-img" alt="" src="./Vite + React_files/author3.png"><p>Emily Carter</p><p>2025-07-20</p></div></div></div><div class="post-container"><div class="cards"><img class="img" src="./Vite + React_files/img4.jpg"><div class="technology"><a href="http://localhost:5173/#">Technology</a></div><div class="Title"><p>The Impact of Technology on the Workplace: How Technology is Changing</p></div><div class="Short_Info"><img class="author-img" alt="" src="./Vite + React_files/author-4.png"><p>Michael Lee</p><p>2025-06-30</p></div></div></div><div class="post-container"><div class="cards"><img class="img" src="./Vite + React_files/img5.jpg"><div class="technology"><a href="http://localhost:5173/#">SportTechnologys</a></div><div class="Title"><p>The Impact of Technology on the Workplace: How Technology is Changing</p></div><div class="Short_Info"><img class="author-img" alt="" src="./Vite + React_files/author5.png"><p>David Kim</p><p>2025-06-15</p></div></div></div><div class="post-container"><div class="cards"><img class="img" src="./Vite + React_files/img6.jpg"><div class="technology"><a href="http://localhost:5173/#">Technology</a></div><div class="Title"><p>The Impact of Technology on the Workplace: How Technology is Changing</p></div><div class="Short_Info"><img class="author-img" alt="" src="./Vite + React_files/author1.png"><p>Laura Smith</p><p>2025-05-28</p></div></div></div><div class="post-container"><div class="cards"><img class="img" src="./Vite + React_files/img7.jpg"><div class="technology"><a href="http://localhost:5173/#">Technology</a></div><div class="Title"><p>The Impact of Technology on the Workplace: How Technology is Changing</p></div><div class="Short_Info"><img class="author-img" alt="" src="./Vite + React_files/author2.png"><p>Daniel Evans</p><p>2025-05-10</p></div></div></div><div class="post-container"><div class="cards"><img class="img" src="./Vite + React_files/img8.jpg"><div class="technology"><a href="http://localhost:5173/#">Technology</a></div><div class="Title"><p>The Impact of Technology on the Workplace: How Technology is Changing</p></div><div class="Short_Info"><img class="author-img" alt="" src="./Vite + React_files/author3.png"><p>Sophia Martinez</p><p>2025-04-22</p></div></div></div><div class="post-container"><div class="cards"><img class="img" src="./Vite + React_files/img9.jpg"><div class="technology"><a href="http://localhost:5173/#">Technology</a></div><div class="Title"><p>The Impact of Technology on the Workplace: How Technology is Changing</p></div><div class="Short_Info"><img class="author-img" alt="" src="./Vite + React_files/author1.png"><p>James Wilson</p><p>2025-04-05</p></div></div></div><div class="post-container"><div class="cards"><img class="img" src="./Vite + React_files/img10.jpg"><div class="technology"><a href="http://localhost:5173/#">Technology</a></div><div class="Title"><p>The Impact of Technology on the Workplace: How Technology is Changing</p></div><div class="Short_Info"><img class="author-img" alt="" src="./Vite + React_files/author6.png"><p>Olivia Brown</p><p>2025-03-18</p></div></div></div></div></div><footer class="footer"><div class="container-footer"><div class="info"><div class="about"><h2>About:</h2><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam</p></div><div class="email"><p><strong> Email </strong>: info@jstemplate.net</p><p><span> Phone </span> : 880 123 456 789</p></div></div><div class="link"><div class="quick-list"><h2>Quick Link</h2><a href="http://localhost:5173/#">Home</a><a href="http://localhost:5173/#">About</a><a href="http://localhost:5173/#">Blog</a><a href="http://localhost:5173/#">Archived</a><a href="http://localhost:5173/#">Author</a><a href="http://localhost:5173/#">Contact</a></div><div class="category-link"><h2>Category</h2><a href="http://localhost:5173/#">Lifestyle</a><a href="http://localhost:5173/#">Technology</a><a href="http://localhost:5173/#">Travel</a><a href="http://localhost:5173/#">Business</a><a href="http://localhost:5173/#">Economy</a><a href="http://localhost:5173/#">Sports</a></div></div><div class="m-newsletter"><h2 class="title">Weekly Newsletter</h2><p>Get blog articles and offers via email</p><div class="input-wrapper"><img class="vector" alt="" src="./Vite + React_files/vector.png"><input class="input" placeholder="Your Email" type="text"></div><button class="button">subscribe</button></div></div><div class="Copyright"><div class="Copyright-Info"><img alt="" src="./Vite + React_files/Logo.svg"><p>© JS Template 2023. All Rights Reserved</p></div><div class="link2"><a href="http://localhost:5173/#">Terms of Use</a><a href="http://localhost:5173/#">Privacy Policy</a><a href="http://localhost:5173/#">Cookie Policy</a></div></div></footer></div></div></div>
+    <script type="module" src="./Vite + React_files/main.jsx"></script>
+  
+
+</body></html>

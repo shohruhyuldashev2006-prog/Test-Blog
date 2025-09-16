@@ -1,0 +1,250 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+@media screen and (max-width: 1218px) {
+  .container-footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    margin-top: 50px;
+  }
+
+  .m-newsletter {
+    margin: 2rem auto 0;
+  }
+
+  .about,
+  .email {
+    position: relative;
+    left: 2rem;
+  }
+}
+
+@media (max-width: 1216px) {
+  .Copyright {
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+.container-footer {
+  max-width: 1216px; /* width emas, max-width ishlatiladi */
+  margin: 0 auto; /* markazga tushadi */
+  padding: 60px 20px; /* chap-o‘ngdan joy qoldiradi */
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap; /* kichik ekranlarda pastga tushadi */
+  background-color: var(--background);
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  width: 289px;
+  height: 236px;
+  gap: 24px;
+}
+
+.about {
+  margin-bottom: 10px;
+}
+
+.about h2 {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 600;
+  color: var(--title);
+  line-height: 28px;
+  margin-bottom: 15px;
+}
+
+.about p {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 200;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+}
+
+.email {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 208px;
+  height: 52px;
+}
+
+.email p {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 400;
+}
+
+.email strong {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 600;
+}
+
+.link {
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+}
+
+.quick-list,
+.category-link {
+  display: flex;
+  flex-direction: column;
+  width: 89px;
+  height: 184px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 400;
+  gap: 8px;
+  color: var(--title);
+}
+
+.quick-list a,
+.category-link a {
+  text-decoration: none;
+  color: var(--title);
+}
+
+.quick-list h2,
+.category-link h2 {
+  width: 90px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 600;
+  color: var(--title);
+}
+
+.m-newsletter {
+  width: 392px;
+  height: 254px;
+  padding: 32px;
+  border-radius: 12px;
+  background-color: var(--background);
+  position: relative;
+  bottom: 1.5rem;
+}
+
+.m-newsletter h2 {
+  margin-bottom: 8px;
+  text-align: center;
+  font-size: 25px;
+  font-family: "Work Sans", sans-serif;
+  font-weight: 600;
+  color: var(--title);
+}
+
+.m-newsletter p {
+  text-align: center;
+  font-weight: 400;
+  font-size: 16px;
+  font-family: "Work Sans", sans-serif;
+  font-weight: 400;
+  color: var(--title);
+}
+
+.input-wrapper {
+  position: relative;
+  width: 320px;
+  margin-top: 30px;
+  position: relative;
+  left: 4rem;
+}
+
+.input-wrapper .input {
+  width: 260px;
+  height: 25px;
+  border-radius: 6px;
+  padding: 12px 16px 12px 40px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: transform 1s;
+}
+
+.input-wrapper .vector {
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 17px;
+  height: 13px;
+}
+
+.button {
+  margin-top: 10px;
+  width: 320px;
+  height: 48px;
+  border: none;
+  border-radius: 6px;
+  padding-top: 12px;
+  padding-right: 20px;
+  padding-bottom: 12px;
+  padding-left: 20px;
+  color: white;
+  font-weight: bold;
+  background-color: #4b6bfb;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: transform 1s;
+  position: relative;
+  left: 4rem;
+}
+
+.button:hover {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  transform: scale(1.05);
+}
+
+.Copyright {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--body-background);
+  padding: 20px 40px;
+  margin-top: 50px;
+  color: var(--title);
+}
+
+.Copyright-Info p {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 400;
+}
+
+.Copyright-Info img {
+  filter: none;
+}
+
+body[data-theme="dark"] .Copyright-Info img {
+  filter: brightness(0) invert(1);
+}
+
+.link2 {
+  display: flex;
+  margin-left: auto;
+  gap: 16px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 400;
+}
+
+.link2 a {
+  text-decoration: none;
+  color: var(--title);
+}
+
+@media screen and (max-width: 1217px) {
+  .Copyright {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .link2 {
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    margin-left: 0;
+  }
+}
